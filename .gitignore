@@ -3,3 +3,4 @@ Thumbs.db
 error_log
 error_log-*.gz
 files.zip
+/files/
